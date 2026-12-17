@@ -10,6 +10,7 @@ const sutraVsets = {
   'pekingkangyur': 'P',
   'ulisakangyur' : 'ulisa',
   'tshalpakangyur': 'TKG',
+  'phugbragkangyur': 'PH',
   'qianlong': 'Q',
   'koreakangyur': 'KO',
   'ylpt': 'ylpt',
@@ -17,6 +18,7 @@ const sutraVsets = {
   // tengyur
   'degetengyur': 'D',
   'narthangtengyur': 'NT',
+  'pekingtengyur': 'PT',
   'pedurmatengyur': 'BT',
   // བཀའ་བརྒྱུད་པ།
   'tilopa': 'TILO',
